@@ -1,0 +1,12 @@
+/* Bundled fonts — all SIL Open Font License 1.1 (see /licenses in the project). */
+@font-face{font-family:"TN Vazir";src:url("../fonts/Vazirmatn-VF.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:"TN Estedad";src:url("../fonts/Estedad-VF.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:"TN Naskh";src:url("../fonts/NotoNaskhArabic-VF.ttf") format("truetype");font-weight:400 700;font-display:block}
+@font-face{font-family:"TN Amiri";src:url("../fonts/Amiri-Regular.ttf") format("truetype");font-weight:400;font-display:block}
+@font-face{font-family:"TN Amiri";src:url("../fonts/Amiri-Bold.ttf") format("truetype");font-weight:700;font-display:block}
+@font-face{font-family:"TN Kufi";src:url("../fonts/NotoKufiArabic-VF.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:"TN Lateef";src:url("../fonts/Lateef-Regular.ttf") format("truetype");font-weight:400;font-display:block}
+@font-face{font-family:"TN Lateef";src:url("../fonts/Lateef-Bold.ttf") format("truetype");font-weight:700;font-display:block}
+@font-face{font-family:"TN Scheh";src:url("../fonts/ScheherazadeNew-Regular.ttf") format("truetype");font-weight:400;font-display:block}
+@font-face{font-family:"TN Lora";src:url("../fonts/Lora-VF.ttf") format("truetype");font-weight:400 700;font-display:block}
+@font-face{font-family:"TN DMSans";src:url("../fonts/DMSans-VF.ttf") format("truetype");font-weight:100 1000;font-display:block}

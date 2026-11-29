@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>TF Notes</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="about/about.css">
+</head>
+<body>
+<div id="app" class="scr"></div>
+<div id="ed" class="scr hide"></div>
+<div id="layer"></div>
+<div id="printroot"></div>
+<div id="toast"></div>
+<div id="old" style="display:none;padding:30px;font-family:sans-serif;direction:rtl;line-height:2">
+  دا اپ د تلیفون نوي «Android System WebView» ته اړتیا لري. مهرباني وکړئ هغه له Play Store څخه نوی کړئ.<br>
+  <span dir="ltr">This app needs a newer “Android System WebView”. Please update it from the Play Store.</span>
+</div>
+<script>
+(function(){
+  var ok = true;
+  try{ new Function('return typeof Promise==="function" && typeof Object.assign==="function" && !!document.body.closest && CSS.supports("color","var(--x)") && CSS.supports("inset-inline-start","0")')() || (ok = false); }catch(e){ ok = false; }
+  if(!ok){ document.getElementById('old').style.display = 'block'; document.getElementById('app').style.display = 'none'; return; }
+  window.onerror = function(m, s, l){ try{ (window.TN_ERR = window.TN_ERR || []).push(m + ' @' + String(s).split('/').pop() + ':' + l); }catch(e){} };
+  ['js/store.js','js/ui.js','js/home.js','js/editor.js','js/sketch.js','js/lock.js','js/export.js','js/templates.js','js/settings.js','about/about-config.js','about/about.js','js/main.js'].forEach(function(s){
+    document.write('<script src="' + s + '"><\/script>');
+  });
+})();
+</script>
+</body>
+</html>

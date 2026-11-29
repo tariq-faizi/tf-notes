@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ps" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>About the developer</title>
+<link rel="stylesheet" href="about.css">
+<style>html,body{margin:0;height:100%;font-family:sans-serif}</style>
+</head><body>
+<!-- Stand-alone page of the module, for an app that prefers to show it as its own page: about.html?lang=en -->
+<script src="about-config.js"></script><script src="about.js"></script>
+<script>TFAbout.open({lang:/[?&]lang=en/.test(location.search)?'en':'ps',onClose:function(){ if(window.Android&&Android.aboutClosed) Android.aboutClosed(); else history.back(); }});</script>
+</body></html>
